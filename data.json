@@ -1,0 +1,251 @@
+{
+  "_help": "Text, numbers, pictures and videos for the home page. Change the words between the quotes and save: the page reads this file every time it loads. Keep every quote, comma and bracket. Keys starting with _ are notes and are not shown. The photos are stand-in stock photos from Unsplash: replace them with real photos of each project before going live.",
+  "hero": {
+    "badge": "Since 2009 · Plots and farmland around Chennai",
+    "title": "South India's leading real estate company",
+    "intro": "DTCP and RERA approved plots and farmland from Ambattur to ECR and Chengalpattu, with free registration and 50/50 EMI at no extra cost.",
+    "highlights": ["DTCP approved", "RERA approved", "Free registration"],
+    "image": "https://images.unsplash.com/photo-1524813686514-a57563d77965?auto=format&fit=crop&w=1000&q=70",
+    "image_alt": "Aerial view of a residential layout with new homes",
+    "card": {
+      "_note": "The small card on the picture. Its price comes from featured_project below.",
+      "label": "Pre-launch · Guduvancherry",
+      "name": "S.M Nagar plots"
+    }
+  },
+  "stats": [
+    {"value": 15, "suffix": "+", "label": "Years of experience"},
+    {"value": 141, "suffix": "+", "label": "Projects completed"},
+    {"value": 15321, "suffix": "+", "label": "Happy customers"},
+    {"value": 33, "suffix": "M+", "label": "Sq.ft of land sold"}
+  ],
+  "featured_project": {
+    "_note": "The large dark section. video: any YouTube link (youtu.be/…, youtube.com/watch?v=…, shorts) or \"\" for no video. video_thumbnail: the picture shown with a big play button that opens the video in a pop-up; \"\" uses image instead.",
+    "eyebrow": "Now launching · Ongoing",
+    "name": "S.M Nagar, Guduvancherry",
+    "description": "Dream investment and immediate building: fully developed plots in Guduvancherry, DTCP and RERA approved and ready for your home.",
+    "image": "https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=1000&q=70",
+    "image_alt": "Row of new homes on a developed residential layout",
+    "video": "https://youtu.be/H3LHt0ppdIM",
+    "video_thumbnail": "https://i.ytimg.com/vi/H3LHt0ppdIM/maxresdefault.jpg",
+    "badge": "Pre-launch offer",
+    "price_label": "Pre-launch price",
+    "price": "₹1,950",
+    "unit": "/ sq.ft",
+    "old_price_label": "Launch price",
+    "old_price": "₹2,400",
+    "features": ["24/7 electricity", "Advanced water systems", "Well-planned layout", "Infrastructure in place"],
+    "nearby": ["Urapakkam new bus stand", "Upcoming Guduvancherry Metro", "Siruseri IT Park", "Botanical garden"],
+    "phone": "+91 95147 47747"
+  },
+  "projects": {
+    "_help": "Cards in the Ongoing, Our projects and Upcoming tabs, in order; the slider scrolls through them. image: picture link or file. mirror: true flips the picture left-to-right. video (Ongoing and Our projects cards): any YouTube link, or \"\" for none. Every video opens in a pop-up. video_in_picture: true shows video_thumbnail (or image if it is \"\") with a big play button; false shows image with a Watch video button. A card with video \"\" shows its picture only. A chip that mentions gold is shown in gold. For finished projects, fill price_then, price_now and growth, or leave them \"\" and write a note.",
+    "eyebrow": "Our projects",
+    "title": "Land that grows in value",
+    "intro": "Approved plots and farmland in Chennai's fastest-growing corridors, priced per sq.ft with no hidden registration cost.",
+    "tabs": {"ongoing": "Ongoing", "completed": "Our projects", "upcoming": "Upcoming"},
+    "ongoing": [
+      {
+        "name": "S.M Nagar, Guduvancherry",
+        "location": "Guduvancherry, Chennai",
+        "type": "Residential plots",
+        "description": "Fully developed plots, DTCP and RERA approved and ready for you to build your home.",
+        "chips": ["Pre-launch offer", "Near Urapakkam bus stand", "Siruseri IT Park"],
+        "price": "₹1,950",
+        "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false,
+        "video": "",
+        "video_thumbnail": "",
+        "video_in_picture": false
+      },
+      {
+        "name": "Ambattur Ayapakkam",
+        "location": "Ambattur, Chennai",
+        "type": "Residential plots",
+        "description": "City life with suburban peace, and an easy commute to IT and industrial hubs.",
+        "chips": ["Near VR Mall", "Anna Nagar", "Dr. M.G.R University"],
+        "price": "₹5,100",
+        "image": "https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false,
+        "video": "https://youtu.be/H3LHt0ppdIM",
+        "video_thumbnail": "https://i.ytimg.com/vi/H3LHt0ppdIM/maxresdefault.jpg",
+        "video_in_picture": false
+      },
+      {
+        "name": "ECR Kadapakkam",
+        "location": "East Coast Road",
+        "type": "Beach-view farmland",
+        "description": "Your coastal getaway: prime farmland with sea views and strong investment potential.",
+        "chips": ["From 10,000 sq.ft", "Free registration"],
+        "price": "₹177",
+        "image": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false,
+        "video": "https://youtu.be/W4GoRmZq8cI",
+        "video_thumbnail": "https://i.ytimg.com/vi/W4GoRmZq8cI/maxresdefault.jpg",
+        "video_in_picture": false
+      },
+      {
+        "name": "Melavalampettai",
+        "location": "Chengalpattu",
+        "type": "Residential plots",
+        "description": "Own a plot near Chengalpattu: pay 50% now and the rest in EMIs at no extra cost.",
+        "chips": ["50/50 at ₹170 / sq.ft", "1 g gold coin", "Free registration"],
+        "price": "₹339",
+        "image": "https://images.unsplash.com/photo-1592595896551-12b371d546d5?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false,
+        "video": "https://youtu.be/3BmicDOaBbA",
+        "video_thumbnail": "https://i.ytimg.com/vi/3BmicDOaBbA/maxresdefault.jpg",
+        "video_in_picture": false
+      },
+      {
+        "name": "Sirupaniyur",
+        "location": "Chengalpattu",
+        "type": "Residential plots",
+        "description": "Plots close to schools, temples and churches, four minutes from the Chengalpattu toll.",
+        "chips": ["50/50 EMI", "Free registration"],
+        "price": "₹475",
+        "image": "https://images.unsplash.com/photo-1599427303058-f04cbcf4756f?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false,
+        "video": "https://youtu.be/yIEgCdHYCTQ",
+        "video_thumbnail": "https://i.ytimg.com/vi/yIEgCdHYCTQ/maxresdefault.jpg",
+        "video_in_picture": true
+      },
+      {
+        "name": "Rajapalayam",
+        "location": "Near Thozhupedu Railway Station",
+        "type": "Farmland",
+        "description": "Large farmland parcels close to SRM Agri College, the railway station and the bus depot.",
+        "chips": ["From 10,000 sq.ft", "Free registration"],
+        "price": "₹78",
+        "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false,
+        "video": "https://youtu.be/LfLZTcC0yqU",
+        "video_thumbnail": "https://i.ytimg.com/vi/LfLZTcC0yqU/maxresdefault.jpg",
+        "video_in_picture": false
+      },
+      {
+        "name": "Orathi",
+        "location": "Near Melmaruvathur",
+        "type": "Farmland",
+        "description": "Farmland at Melmaruvathur, just 500 metres from the Orathi bus depot.",
+        "chips": ["2 g gold coin", "Free registration"],
+        "price": "₹114",
+        "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false,
+        "video": "https://youtu.be/HObv5ejoDZU",
+        "video_thumbnail": "https://i.ytimg.com/vi/HObv5ejoDZU/maxresdefault.jpg",
+        "video_in_picture": false
+      }
+    ],
+    "completed": [
+      {
+        "name": "Doctor Township",
+        "subtitle": "Guduvancherry · Our flagship project",
+        "badge": "Sold out · 2014",
+        "price_then": "₹685",
+        "price_now": "₹3,500",
+        "growth": "5.1×",
+        "note": "",
+        "image": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false,
+        "video": "https://youtu.be/w88SCWggebw",
+        "video_thumbnail": "https://i.ytimg.com/vi/w88SCWggebw/maxresdefault.jpg",
+        "video_in_picture": false
+      },
+      {
+        "name": "Sri Kallaazhagar City",
+        "subtitle": "Manimangalam",
+        "badge": "Sold out · 2015",
+        "price_then": "₹415",
+        "price_now": "₹1,600",
+        "growth": "3.9×",
+        "note": "",
+        "image": "https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false,
+        "video": "https://youtu.be/QhIBAze9PU8",
+        "video_thumbnail": "https://i.ytimg.com/vi/QhIBAze9PU8/maxresdefault.jpg",
+        "video_in_picture": false
+      },
+      {
+        "name": "Sky City Phase-1",
+        "subtitle": "Near Chennai",
+        "badge": "Sold out",
+        "price_then": "",
+        "price_now": "",
+        "growth": "",
+        "note": "Affordable plots near Chennai, fully sold out.",
+        "image": "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false,
+        "video": "",
+        "video_thumbnail": "",
+        "video_in_picture": false
+      },
+      {
+        "name": "Sky Home City",
+        "subtitle": "Near Tambaram",
+        "badge": "Sold out",
+        "price_then": "",
+        "price_now": "",
+        "growth": "",
+        "note": "A landmark success: free registration, free patta and 3 g gold coins.",
+        "image": "https://images.unsplash.com/photo-1598228723793-52759bba239c?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false,
+        "video": "",
+        "video_thumbnail": "",
+        "video_in_picture": false
+      }
+    ],
+    "upcoming": [
+      {
+        "name": "Ayyapakkam",
+        "location": "Chennai",
+        "description": "Plots getting ready, with excellent connectivity to all major parts of Chennai.",
+        "plots": "125",
+        "image": "https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false
+      },
+      {
+        "name": "Manimangalam",
+        "location": "Near Tambaram",
+        "description": "A new layout in a rapidly developing area with booming industries.",
+        "plots": "300",
+        "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false
+      },
+      {
+        "name": "Guduvancherry",
+        "location": "Chennai",
+        "description": "Our biggest project yet, back where our first township began.",
+        "plots": "500",
+        "image": "https://images.unsplash.com/photo-1558036117-15d82a90b9b1?auto=format&fit=crop&w=1000&q=70",
+        "mirror": false
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Happy land owners",
+    "title": "What our customers say",
+    "items": [
+      {
+        "quote": "A good atmosphere, a road-facing plot at a budget-friendly price, and great coordination from the team.",
+        "name": "Ganesh Kumar",
+        "detail": "Plot owner, Melavalampettai"
+      },
+      {
+        "quote": "The price and location of my road plot are both very good. I'm happy with my purchase.",
+        "name": "Power Prasath",
+        "detail": "Plot owner, Melavalampettai"
+      },
+      {
+        "quote": "A good office visit. The team explained everything clearly and their approach was excellent.",
+        "name": "R Radhakrishnan",
+        "detail": "Chennai"
+      },
+      {
+        "quote": "Budget-friendly price near Melavalampettai, and a good choice for future investment.",
+        "name": "K. Srinivasan Kanniyappan",
+        "detail": "Booking customer"
+      }
+    ]
+  }
+}
